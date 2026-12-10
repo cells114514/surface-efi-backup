@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>MarvellSkywalkProbe</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.surface.MarvellSkywalkProbe</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>MarvellSkywalkProbe</string>
+	<key>CFBundlePackageType</key>
+	<string>KEXT</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.5.0</string>
+	<key>CFBundleVersion</key>
+	<string>0.5.0</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>MarvellSkywalkProbe</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>local.surface.MarvellSkywalkProbe</string>
+			<key>IOClass</key>
+			<string>MarvellSkywalkProbe</string>
+			<key>IOProviderClass</key>
+			<string>MarvellW8897Controller</string>
+			<key>IOProbeScore</key>
+			<integer>1000</integer>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.iokit.IO80211Family</key>
+		<string>1200.13.1</string>
+		<key>com.apple.iokit.IOSkywalkFamily</key>
+		<string>1.0</string>
+		<key>com.apple.driver.corecapture</key>
+		<string>1.0.4</string>
+		<key>com.apple.iokit.IONetworkingFamily</key>
+		<string>1.5.0</string>
+		<key>com.apple.kpi.bsd</key>
+		<string>12.0</string>
+		<key>com.apple.kpi.iokit</key>
+		<string>12.0</string>
+		<key>com.apple.kpi.libkern</key>
+		<string>12.0</string>
+		<key>com.apple.kpi.mach</key>
+		<string>12.0</string>
+		<key>brainworks.driver.MarvellW8897</key>
+		<string>1.0.0</string>
+	</dict>
+	<key>OSBundleRequired</key>
+	<string>Root</string>
+</dict>
+</plist>
